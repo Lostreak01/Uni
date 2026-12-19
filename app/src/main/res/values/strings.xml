@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">The Little Universe</string>
+    <string name="tagline">A tiny universe where every little thing makes you smile.</string>
+    <string name="nav_hub">Universe</string>
+    <string name="nav_map">Worlds</string>
+    <string name="nav_games">Games</string>
+    <string name="nav_creatures">Album</string>
+    <string name="nav_notes">Notes</string>
+    <string name="action_back">Back</string>
+    <string name="action_close">Close</string>
+    <string name="action_pause">Pause</string>
+    <string name="action_resume">Resume</string>
+    <string name="action_save">Save</string>
+    <string name="action_settings">Settings</string>
+</resources>

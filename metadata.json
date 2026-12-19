@@ -1,0 +1,6 @@
+{
+  "name": "The Little Universe",
+  "description": "A tiny magical universe of 25 ultra-cute, relaxing stress-relief mini-games, adorable creatures, and little notes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
